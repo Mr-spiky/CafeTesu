@@ -1,67 +1,37 @@
-# UIGen
+# Cafe Tesu (Demo Website) ☕
 
-AI-powered React component generator with live preview.
+> A beautiful, modern demo website built for a premium cafe dining experience. 
 
-## Prerequisites
+This repository contains the source code for a highly interactive and visually engaging web application showcasing the "Cafe Tesu" brand. The project focuses on stunning modern web design aesthetics, smooth animations, and a rich user experience.
 
-- Node.js 18+
-- npm
+## ✨ Key Features
+- **Dynamic Aesthetic Design:** Modern UI designed with Tailwind CSS, focused on typography and negative space.
+- **Micro-Interactions & Animations:** Extensive use of Framer Motion for scroll reveals, parallax effects, and animated statistics.
+- **Custom Cursor:** Unique custom cursor that adapts to various hover states to feel more engaging.
+- **Horizontal Scrolling Gallery:** Immersive horizontal parallax section for atmospheric cafe photography.
+- **Masonry Image Grid:** Beautiful, varied grid layout displaying the finest dishes.
+- **Fully Responsive:** Smooth experience across desktop, tablet, and mobile devices.
 
-## Setup
+## 🛠️ Technology Stack
+- **Framework:** Next.js 16
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Language:** JavaScript/React
 
-1. **Optional** Edit `.env` and add your Anthropic API key:
+## 🚀 Getting Started
 
-```
-ANTHROPIC_API_KEY=your-api-key-here
-```
-
-The project will run without an API key. Rather than using a LLM to generate components, static code will be returned instead.
-
-2. Install dependencies and initialize database
-
+First, install the dependencies:
 ```bash
-npm run setup
+npm install
 ```
 
-This command will:
-
-- Install all dependencies
-- Generate Prisma client
-- Run database migrations
-
-## Running the Application
-
-### Development
-
+Then, run the development server:
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Usage
-
-1. Sign up or continue as anonymous user
-2. Describe the React component you want to create in the chat
-3. View generated components in real-time preview
-4. Switch to Code view to see and edit the generated files
-5. Continue iterating with the AI to refine your components
-
-## Features
-
-- AI-powered component generation using Claude
-- Live preview with hot reload
-- Virtual file system (no files written to disk)
-- Syntax highlighting and code editor
-- Component persistence for registered users
-- Export generated code
-
-## Tech Stack
-
-- Next.js 15 with App Router
-- React 19
-- TypeScript
-- Tailwind CSS v4
-- Prisma with SQLite
-- Anthropic Claude AI
-- Vercel AI SDK
+## 📝 Note
+This is a demonstration project created to showcase advanced frontend development, UI/UX implementation, and modern layout techniques. All images and content belong to their respective owners.
